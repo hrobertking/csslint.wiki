@@ -9,22 +9,24 @@ This rule is aimed at keeping your website accessible by warning whenever the co
 The following patterns will trigger warnings
 
 ```css
-.highlight {
-    background-color: #ccc;
+.too-light {
+    background-color: rgb(255, 255, 255);
+    color: rgb(200, 200, 200);
 }
-.active {
-    background: #000 url("metal.gif") no-repeat fixed center;
+.also-too-light {
+    background: #fff url("metal.gif") no-repeat fixed center;
+    color: #c8c8c8;
 }
 ```
 
 The following patterns will not trigger a warning
 ```css
 .highlight {
-    background-color: #ccc;
-    color: #000;
+    background-color: #fffff;
+    color: #585858;
 }
 .active {
-    background: #000 url("metal.gif") no-repeat fixed center;
-    color: #fff;
+    background: #000000 url("metal.gif") no-repeat fixed center;
+    color: #a7a7a7;
 }
 ```
