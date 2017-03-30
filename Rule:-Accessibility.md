@@ -12,7 +12,7 @@ This rule is aimed at keeping your website accessible by warning whenever conten
   * by setting `height` or `width` to zero without an associated `after` or `before` pseudoelement
   * by setting `visibility` to "hidden"
 - difficult to read without overriding styles
-  * by having a absolute unit associated with `font-size`, `margin`, or `padding`
+  * by having an absolute unit associated with `font-size`, `margin`, or `padding`
   * by having insufficient contrast between background and foreground colors
 - tied to a specific input device type, e.g., a mouse
   * by specifying `hover` (mouse) without also specifying `active` and `focus` (keyboard)
