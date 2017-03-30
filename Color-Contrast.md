@@ -1,4 +1,4 @@
-The difference between colors, commonly called the "contrast ratio", is an accessibility concern. While this check does not take into consideration the calculated background or foreground color, it will compare both values when specified in the same style rule. A description of the origin of the maths used in the calculation used can be found at (http://juicystudio.com/article/luminositycontrastratioalgorithm.php).
+The difference between colors, commonly called the "contrast ratio", is an accessibility concern. While this check does not take into consideration the calculated background or foreground color, it will compare both values when specified in the same style rule. A description of the origin of the maths used in the calculation used can be found at http://juicystudio.com/article/luminositycontrastratioalgorithm.php.
 
 ## Rule Details
 
