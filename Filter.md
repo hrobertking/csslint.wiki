@@ -2,7 +2,7 @@ The performance history for filters has been long and troubled. While it appears
 
 ## Rule Details
 
-Rule ID: `filter`
+Rule ID: `no-filter`
 
 This rule warns when `filter` is being used in CSS.
 
